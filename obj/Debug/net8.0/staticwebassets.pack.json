@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\09743867-f591-4073-9ead-e350b981f3f1_boy.jpg",
+      "PackagePath": "staticwebassets\\uploads\\09743867-f591-4073-9ead-e350b981f3f1_boy.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\6ab02b34-4afd-4601-bef6-23aca888c003_boy.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6ab02b34-4afd-4601-bef6-23aca888c003_boy.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\83fc7911-82b6-4ef1-be55-10653026b92f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\83fc7911-82b6-4ef1-be55-10653026b92f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\95c4e6cc-651d-4048-881c-5c621c015658.png",
+      "PackagePath": "staticwebassets\\uploads\\95c4e6cc-651d-4048-881c-5c621c015658.png"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\9ee4835f-8d01-4fbe-8f2e-1079c340686f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9ee4835f-8d01-4fbe-8f2e-1079c340686f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\aff7197a-05e5-40a2-806c-0d5f3e59ef2e.png",
+      "PackagePath": "staticwebassets\\uploads\\aff7197a-05e5-40a2-806c-0d5f3e59ef2e.png"
+    },
+    {
+      "Id": "C:\\Users\\Ashna.Sanil\\Downloads\\dotnet\\InternshipHub.API\\wwwroot\\uploads\\bbbbaeb2-86a9-496b-a814-17fa4d22f944_boy.jpg",
+      "PackagePath": "staticwebassets\\uploads\\bbbbaeb2-86a9-496b-a814-17fa4d22f944_boy.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.InternshipHub.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.InternshipHub.API.props",
+      "PackagePath": "build\\InternshipHub.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.InternshipHub.API.props",
+      "PackagePath": "buildMultiTargeting\\InternshipHub.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.InternshipHub.API.props",
+      "PackagePath": "buildTransitive\\InternshipHub.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
